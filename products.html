@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Products | Avenorterra Limited</title>
+  <meta name="description" content="Nigerian export products from Avenorterra Limited, supplied to buyer specification with documentation ready for every shipment.">
+  <link rel="icon" href="assets/logo/emblem.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Sora:wght@400;600;700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div id="site-header"></div>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="wrap">
+        <p class="eyebrow">Products</p>
+        <h1>What we export</h1>
+        <span class="ne-line" aria-hidden="true"></span>
+        <p class="lead">Every product is supplied to your specification, with documentation ready for the shipment.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="wrap">
+        <div class="grid grid-3" id="product-grid"></div>
+      </div>
+    </section>
+    <section class="cta-band">
+      <div class="wrap">
+        <h2>Don't see what you need?</h2>
+        <p>Tell us the product and volume. We will confirm availability.</p>
+        <a class="btn btn-accent" href="index.html#quote">Request a quote</a>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="js/products-data.js"></script>
+  <script src="js/layout.js"></script>
+  <script>
+    const grid = document.getElementById("product-grid");
+    PRODUCTS.forEach(p => {
+      const media = p.image
+        ? `<img src="${p.image}" alt="${p.name}" loading="lazy">`
+        : `<div class="photo" role="img" aria-label="${p.name}"></div>`;
+      grid.insertAdjacentHTML("beforeend", `
+        <a class="card card-link card-media" href="product.html?id=${p.id}">
+          ${media}
+          <h3>${p.name}</h3>
+          <p>${p.summary}</p>
+          <ul class="tags">${p.tags.map(t => `<li>${t}</li>`).join("")}</ul>
+        </a>`);
+    });
+  </script>
+<script src="js/review.js"></script>
+<script src="js/motion.js"></script>
+</body>
+</html>

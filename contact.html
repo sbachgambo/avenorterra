@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact and Request a Quote | Avenorterra Limited</title>
+  <meta name="description" content="Request a quote from Avenorterra Limited. Share the product, quantity and destination and we will reply with specifications and terms.">
+  <link rel="icon" href="assets/logo/emblem.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Sora:wght@400;600;700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div id="site-header"></div>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="wrap">
+        <p class="eyebrow">Contact</p>
+        <h1>Request a quote</h1>
+        <span class="ne-line" aria-hidden="true"></span>
+        <p class="lead">Share the product, quantity and destination. We reply with specifications, availability and indicative terms.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap split split-top">
+        <div>
+          <p class="eyebrow eyebrow-dark">Reach us directly</p>
+          <h2>Prefer to talk first?</h2>
+          <ul class="contact">
+            <li>Email: <a href="mailto:info@yourdomain.com">info@yourdomain.com</a></li>
+            <li>WhatsApp: <a href="https://wa.me/234XXXXXXXXXX">+234 XXX XXX XXXX</a></li>
+            <li>Address: Lagos, Nigeria</li>
+          </ul>
+
+          <p class="eyebrow eyebrow-dark" style="margin-top:2.5rem">What happens next</p>
+          <ol class="steps steps-compact">
+            <li><span class="n mono">01</span><div><h3>We review</h3><p>We read your enquiry and check availability.</p></div></li>
+            <li><span class="n mono">02</span><div><h3>We reply</h3><p>You receive specifications and indicative terms.</p></div></li>
+            <li><span class="n mono">03</span><div><h3>We agree in writing</h3><p>Product, packaging, Incoterm and schedule are confirmed before dispatch.</p></div></li>
+          </ol>
+        </div>
+
+        <form id="quote-form" class="form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" novalidate>
+          <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <label>Full name<input name="name" required autocomplete="name"></label>
+          <label>Company<input name="company" autocomplete="organization"></label>
+          <label>Email<input type="email" name="email" required autocomplete="email"></label>
+          <label>Product<select name="product" id="product-select" required></select></label>
+          <div class="row">
+            <label>Quantity<input name="quantity" placeholder="e.g. 20 tonnes"></label>
+            <label>Destination port<input name="destination" placeholder="e.g. Rotterdam"></label>
+          </div>
+          <label>Message<textarea name="message" rows="4"></textarea></label>
+          <button type="submit" class="btn btn-accent">Send enquiry</button>
+          <p class="status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="js/products-data.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/quote.js"></script>
+<script src="js/review.js"></script>
+<script src="js/motion.js"></script>
+</body>
+</html>

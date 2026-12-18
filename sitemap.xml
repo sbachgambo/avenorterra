@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://www.yourdomain.com/</loc></url>
+  <url><loc>https://www.yourdomain.com/products.html</loc></url>
+  <url><loc>https://www.yourdomain.com/provenance.html</loc></url>
+  <url><loc>https://www.yourdomain.com/compliance.html</loc></url>
+  <url><loc>https://www.yourdomain.com/about.html</loc></url>
+  <url><loc>https://www.yourdomain.com/contact.html</loc></url>
+  <url><loc>https://www.yourdomain.com/product.html?id=sesame-seeds</loc></url>
+  <url><loc>https://www.yourdomain.com/product.html?id=cashew-nuts</loc></url>
+  <url><loc>https://www.yourdomain.com/product.html?id=dried-ginger</loc></url>
+  <url><loc>https://www.yourdomain.com/product.html?id=hibiscus</loc></url>
+  <url><loc>https://www.yourdomain.com/product.html?id=cocoa-beans</loc></url>
+  <url><loc>https://www.yourdomain.com/product.html?id=shea-butter</loc></url>
+</urlset>
